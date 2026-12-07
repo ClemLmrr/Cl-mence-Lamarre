@@ -1,0 +1,6 @@
+{
+  "name": "Clem — Won's Multilingual Voice Assistant",
+  "description": "A minimalistic cream-toned voice assistant powered by Gemini Live API, fluent in French, English, Spanish, Portuguese, and Korean with a calm male professional voice.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
